@@ -1,3 +1,22 @@
+export const CONSTANTS = {
+    APP_NAME: "CoffeeLab",
+    THEMES: {
+        LIGHT: "light",
+        DARK: "dark",
+    },
+    TITLES: {
+        FAVORITES: "Favorites",
+        ORDER_HISTORY: "Order History",
+    },
+    PLACEHOLDER: {
+        FIND_YOUR_COFFEE: "Find your Coffee...",
+    },
+    LIMITS: {
+        MAX_ITEMS_IN_CART: 20,
+        MIN_PASSWORD_LENGTH: 8,
+    },
+};
+
 // Product type related constants
 export const PRODUCT_TYPES = {
     COFFEE: "Coffee",
@@ -26,4 +45,12 @@ export const CURRENCY = {
     CNY: { code: "CNY", symbol: "¥" },
     CHF: { code: "CHF", symbol: "Fr" },
     SEK: { code: "SEK", symbol: "kr" },
+};
+
+
+export const BUTTON_TITLES = {
+    ADD_TO_CART: "Add to Cart",
+    BUY_NOW: "Buy Now",
+    PAY_WITH: (paymentMode: string) => `Pay with ${paymentMode}`,
+    PAY: "Pay",
 };
